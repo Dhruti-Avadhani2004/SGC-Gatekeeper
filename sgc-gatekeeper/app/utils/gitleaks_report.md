@@ -1,0 +1,7 @@
+| RuleID | File | Line | Secret | Description |
+|--------|------|------|--------|-------------|
+| generic-api-key | temp_repos/Dhruti-Avadhani2004_sgc-gatekeeper-testbed_20260618062824/kitchen_sink.py | 32 | 1a2b3c4d5e6f7g8h9i0j... | Detected a Generic API Key, potentially exposing access to various services and sensitive operations. |
+| private-key | temp_repos/Dhruti-Avadhani2004_sgc-gatekeeper-testbed_20260618062824/secrets.txt | 7 | -----BEGIN RSA PRIVA... | Identified a Private Key, which may compromise cryptographic security and sensitive data encryption. |
+| generic-api-key | temp_repos/Dhruti-Avadhani2004_sgc-gatekeeper-testbed_20260618062824/secrets.txt | 5 | abcd1234efgh5678ijkl... | Detected a Generic API Key, potentially exposing access to various services and sensitive operations. |
+| stripe-access-token | temp_repos/Dhruti-Avadhani2004_sgc-gatekeeper-testbed_20260618062824/config.py | 6 | sk_test_4eC39HqLyjWD... | Found a Stripe Access Token, posing a risk to payment processing services and sensitive financial data. |
+| private-key | temp_repos/Dhruti-Avadhani2004_sgc-gatekeeper-testbed_20260618062824/config.py | 8 | -----BEGIN RSA PRIVA... | Identified a Private Key, which may compromise cryptographic security and sensitive data encryption. |

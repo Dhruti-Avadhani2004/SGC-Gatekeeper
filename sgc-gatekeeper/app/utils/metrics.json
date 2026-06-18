@@ -1,0 +1,5 @@
+{
+    "gitleaks_total": 5,
+    "trivy_unique_packages": 5,
+    "trivy_unique_cves": 50
+}

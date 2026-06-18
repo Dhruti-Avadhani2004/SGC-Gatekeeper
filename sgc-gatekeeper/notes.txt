@@ -1,0 +1,10 @@
+curl -X POST http://127.0.0.1:8000/webhook -H "Content-Type: application/json" -d "{\"repository\":{\"full_name\":\"Dhruti-Avadhani2004/sgc-gatekeeper-testbed\",\"clone_url\":\"https://github.com/Dhruti-Avadhani2004/sgc-gatekeeper-testbed.git\"}}"
+
+uvicorn main:app --reload --port 8000
+
+npm run dev
+
+
+uvicorn main_semgrep:app --reload --port 8001
+
+curl -X POST "http://127.0.0.1:8001/semgrep-scan" -H "Content-Type: application/json" -d "{\"repository\":{\"full_name\":\"Dhruti-Avadhani2004/sgc-gatekeeper-testbed\",\"clone_url\":\"https://github.com/Dhruti-Avadhani2004/sgc-gatekeeper-testbed.git\"}}"

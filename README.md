@@ -61,7 +61,7 @@ SGC_Gatekeeper/
 
 ## Demo
 
-Full implementation video: [Add Video Link Here]
+Full implementation video: [Video Link Here](https://youtu.be/qTXuZEjQkrs)
 
 ---
 
